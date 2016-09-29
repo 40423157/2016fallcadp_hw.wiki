@@ -1,0 +1,4 @@
+radius半徑、corner角落、gusset段、thickness厚度、diameter直徑、mount套、掛上去、symmrtric對稱、lnitially一開始、oriente定方位
+plane面、indicate表示、arrow箭頭、bottom底部、respectively分別、rotate旋轉、parallel平行、equivalent等同、construct結構
+sketch工程圖、profile輪廓、automatic自動、coincident一模一樣、constraint約束、horizontal水平、perpendicular垂直、approximate大概
+alternating交流
